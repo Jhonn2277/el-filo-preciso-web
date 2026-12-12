@@ -1,0 +1,508 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #131314da;
+}
+html{
+    scroll-behavior: smooth;
+}
+body.no-scroll{
+    overflow: hidden;
+    height: 100vh;
+}
+.Header{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    background: #131314;
+    padding: 5px;
+    
+    
+}
+.img-hero{
+    width: 100%;
+    height: 100%;
+}
+.img-cards{
+    width: 350px;
+    height: 370px;
+}
+
+.text-logo{
+    font-size: 35px;
+    margin-left: 2rem;
+    padding-bottom: 5px;
+}
+.links-nav, .text-logo{
+    color: #FFFFFF;
+    font-family: roboto;
+}
+.links-nav{
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+    margin-right: 2rem;
+    
+}
+.links-nav::after{
+    height: 2px;
+    position: absolute;
+    background-color: #FFFFFF;
+    content: "";
+    width: 0;
+    bottom: 0;
+    left: 50%;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+.links-nav:hover::after{
+    width: 100%;
+    left: 0;
+    
+}
+#btnCerrar{
+    display: none;
+}
+#menu{
+    display: flex;
+    flex-direction: row;
+    
+}
+.links-nav{
+    font-size: 28px;
+    font-weight: bolder;
+}
+.home{
+    display: flex;
+    flex-direction: row;
+}
+
+.cont-home{
+    position: absolute;
+    margin-left:10rem ;
+    margin-top: 6rem;
+}
+.Title-principal{
+    color: #FFFFFF;
+    font-size: 6rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.eslogan{
+    color: #FFFFFF;
+    font-size: 4rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.CTA{
+    padding: 16px 32px;
+    font-size: 25px;
+    font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    min-width: 15rem;
+    margin-left: 20%;
+    border-radius: 5px;
+    transition: transform 0.2s ease;
+    letter-spacing: 2px;
+    background: linear-gradient( #FFFFFF, transparent);
+    border: 2px solid #FFFFFF;
+    color: #131314;
+    
+    
+}
+.CTA:hover{
+    transform: scale(1.1);
+}
+h3{
+    font-size: 30px;
+    color: #FFFFFF;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 8rem;
+
+}
+.Servicios{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 3rem;
+    background: #FFFFFF;
+    border-radius: 65% 22% 85%;
+}
+.cards{
+    padding-bottom: 1rem;
+    background: #111314;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 350px;
+
+    
+}
+.estrellas{
+    color: #FFFFFF;
+    font-size: 25px;
+    letter-spacing: 1px;
+
+}
+.title-serv{
+    background: #353636c9;
+    padding: 10px;
+    border-radius: 2px; 
+    
+
+}
+.title-serv, .description, .btn-detalles{
+    color: #FFFFFF;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.title-serv{
+    font-size: 27px;
+}
+.btn-detalles{
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 20px;
+    background-image: linear-gradient(transparent);
+    min-width: 150px;
+    color: #131314;
+    letter-spacing: 2px;
+    transition: transform 0.2s ease;
+    border: 1px solid #FFFFFF;
+}
+.btn-detalles:hover{
+transform: scale(0.90);
+}
+.description{
+    font-size: 17px;
+}
+
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15rem;
+    background: #353636c9; 
+}
+.cont-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 15rem;
+    max-height: 25rem;
+    
+}
+.text-footer{
+    color: #FFFFFF;
+    font-size: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-right: 0;
+    
+}
+.text-footer{
+    text-align: center;
+}
+.title-footer{
+    font-size: 25px;
+    color: #FFFFFF;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+
+    
+}
+.tile-footer{
+    
+    text-align: center;
+    margin: 0;
+    margin-top: 20px;
+    
+    
+    
+}
+.img-redes{
+    width: 32px;
+    height: 32px;
+    background: #FFFFFF;
+    border-radius: 2px;
+    padding: 5px;
+    margin-right: 5px;
+    
+    
+}
+.copyriht{
+    text-align: center;
+    color: #FFFFFF;
+    margin: 0;
+    font-size: 25px;
+    background: #111314;
+    padding: 20px;
+}
+#btnMenu{
+    width: 64px;
+    height: 64px;
+    display: none;
+}
+.cont-tarifas{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    min-width: 320px;
+    margin: 0 auto;
+
+}
+.card-tarifas{
+    background: linear-gradient(#111314, #131314, transparent);
+    padding: 10px;
+    border: #FFFFFF, 1px solid;
+    transition: transform 0.2s ease;
+
+}
+.card-tarifas:hover{
+transform: scale(1.1);
+border: 1px solid goldenrod;
+}
+.name-tarifas, .subtitle-tarifas{
+    color: #FFFFFF;
+    
+}
+.name-tarifas{
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+}
+.precio{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    background: linear-gradient(silver, transparent);
+    padding: 5px;
+    color: #111314;
+    width: 50px;
+    
+}
+
+@media(min-width: 300px ) and (max-width: 500px ) {
+   
+    
+    .text-logo{
+font-size: 28px;
+    } 
+
+    #btnMenu{
+        display: flex;
+    }
+    #btnCerrar{
+        width: 3rem;
+        height: 3rem;
+        position:fixed;
+        background: none;
+        border: none;
+    }
+    #btnCerrar.activo{
+        display: flex
+    }
+    #menu{
+        display: flex;
+
+        transform: translateY(-15px) translateX(-15) scale(0.95);
+        visibility: hidden;
+        position: absolute;
+        transition: all 0.3s ease-out;
+        transform-origin: top left;
+        pointer-events: none;
+    }
+    
+    
+    #menu.activo{
+        text-align: center;
+        pointer-events: auto;
+        opacity: 1;
+        right: 0;
+        visibility: visible;
+        transform:  translateY(0) translateX(0) scale(1);
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        gap: 10px;
+        top: 0;
+        z-index: 9999;
+        width: 10rem;
+        height: 27rem;
+        background: #131314;
+        padding-bottom: 37rem;
+        box-shadow: 0 0 0 100vmax #1313148f;
+        
+    }
+    #menu.activo .links-nav{
+        display: flex;
+
+    }
+    
+    .links-nav{
+        top: 5rem;
+        text-align: center;
+        padding: 10px;
+        display: none;
+        
+    
+    }
+    h3{
+        text-align: center;
+        margin-left: 0;
+    }
+    
+
+    .Servicios{
+        display: flex;
+        flex-direction: column;
+        border-radius: none;
+        background: #ffffff00;
+        border-radius: 20% 90% 30% 90%;
+        padding-bottom: 2rem;
+    }
+    .Title-principal{
+        font-size: 38px;
+    }
+    .eslogan{
+       font-size: 29px;
+    }
+    .CTA{
+        min-width: 65px;
+        margin-left: 2rem;
+        font-size: 20px;
+       
+        
+    }
+    .cont-home{
+        margin-left: 2rem;
+        margin-top: 10px;
+        
+    }
+    
+    .cards{
+        max-width: 350px;   
+    }
+    .img-cards{
+        width: 350px;
+        height: 400px;
+    }
+    .title-serv{
+        font-size: 28px;
+        padding: 10px;
+        background: #353636c9;
+        border-radius: 2px;
+    }
+    
+    .description{
+        font-size: 25px;
+    }
+    .btn-detalles{
+        font-size: 23px;
+    }
+    .estrellas{
+        color: #FFFFFF;
+        font-size: 25px;
+    }
+    .cont-tarifas{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        width: 85%;
+    }
+    .name-tarifas{
+        font-size: 27px;
+    }
+    .precio{
+        font-size: 25px;
+    }
+
+    
+    .img-hero{
+        width: 100%;
+        height: 350px;
+    }
+    .footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        
+
+    }
+    .text-footer, p{
+        font-size: 23px;
+        text-align: center;
+        color: #FFFFFF;
+        text-decoration: none;
+
+
+    }
+    .tile-footer{
+        display: none;
+    }
+    .cont-footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        max-width: 300px;
+        max-height:500px ;
+        gap: 15px;
+    }
+    .line-footer, hr{
+        width: 90%;
+        height: 2px;
+        color: #FFFFFF;
+        background: #FFFFFF;
+    }
+    
+    .title-footer{
+        font-size: 30px;
+        padding: 8px;
+        background: #111314;
+        border-radius: 3px;
+    }
+    .img-redes{
+        width: 32px;
+        height: 32px;
+    }
+    .copyriht{
+        font-size: 22px;
+    }
+}
+@media(min-width: 980px ) and (max-width: 1100px) {
+    .cont-home{
+        margin-left: 3rem;
+        margin-top: 3rem;
+    }
+    .Title-principal{
+        font-size: 4rem;
+    }
+    .eslogan{
+        font-size: 3rem;
+    }
+    .home{
+        width: 100%;
+    }
+    .Servicios{
+        gap: 20px;
+    }
+    .cards{
+        width: 300px;
+    }
+    .img-cards{
+        width: 300px;
+    }
+    .footer{
+        gap: 5rem;
+    }
+}
